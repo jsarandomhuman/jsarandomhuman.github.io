@@ -1,2 +1,2 @@
-# jsarandomhuman.github.io-
+# jsarandomhuman.github.io
 Whatever
